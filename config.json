@@ -1,5 +1,5 @@
 {
-  "dataSource": "./data/libros-sbs.csv",
+  "dataSource": "./libros-sbs.csv",
   "questions": [
     {
       "id": "summer_goal",
