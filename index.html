@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sales Business School | Quiz de libros de verano</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/style.css">
+</head>
+<body>
+  <script id="sbs-books-quiz-config" type="application/json" data-config-url="./config.json"></script>
+  <div class="sbs-books-quiz is-intro is-preview">
+    <section class="quiz-hero">
+      <div class="quiz-hero__copy">
+        <img class="quiz-brand__logo" src="https://salesbusinessschool.es/wp-content/uploads/2025/07/logo-salesbusinessschool.svg" alt="Sales Business School">
+        <div class="quiz-kicker">Seleccion de verano</div>
+        <h1>Encuentra el libro que más te va a empujar este verano.</h1>
+        <p class="quiz-lede">Responde 6 preguntas rápidas y te recomendamos el libro de Sales Business School que mejor encaja contigo, por qué y cuál es el siguiente paso si quieres ir más allá.</p>
+        <div class="quiz-meta">
+          <span><i class="quiz-meta__icon">📚</i>Libros recomendados</span>
+          <span><i class="quiz-meta__icon">⏱</i>2 minutos</span>
+          <span><i class="quiz-meta__icon">✦</i>Resultado inmediato</span>
+        </div>
+        <div class="quiz-hero__actions">
+          <button id="sbs-quiz-start" type="button" class="quiz-button quiz-button--primary">Comenzar</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="quiz-shell">
+      <div class="quiz-progress">
+        <div class="quiz-progress__rail"><span id="sbs-quiz-progress-bar"></span></div>
+        <div class="quiz-progress__labels">
+          <strong id="sbs-quiz-progress-text">Pregunta 1 de 6</strong>
+          <span id="sbs-quiz-step-label">Empezamos por tu objetivo</span>
+        </div>
+      </div>
+
+      <div id="sbs-quiz-question" class="quiz-question" aria-live="polite"></div>
+
+      <div class="quiz-actions">
+        <button id="sbs-quiz-back" type="button" class="quiz-button quiz-button--ghost">Anterior</button>
+        <button id="sbs-quiz-restart" type="button" class="quiz-button quiz-button--ghost is-hidden">Volver a empezar</button>
+      </div>
+    </section>
+
+    <section id="sbs-quiz-result" class="quiz-result is-hidden" aria-live="polite"></section>
+  </div>
+
+  <script src="./assets/app.js"></script>
+</body>
+</html>

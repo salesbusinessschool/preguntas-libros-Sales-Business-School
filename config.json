@@ -1,0 +1,99 @@
+{
+  "dataSource": "./data/libros-sbs.csv",
+  "questions": [
+    {
+      "id": "summer_goal",
+      "step": "01",
+      "eyebrow": "Objetivo de verano",
+      "question": "Este verano quiero salir con una ventaja clara en...",
+      "options": [
+        { "label": "Vender mejor en B2B", "weights": { "Habilidades de Venta": 4 } },
+        { "label": "Pensar con más estrategia", "weights": { "Estrategia y análisis": 4 } },
+        { "label": "Negociar e influir mejor", "weights": { "Negociación y persuasión": 4 } },
+        { "label": "Liderar con más criterio", "weights": { "Liderazgo y habilidades blandas": 4 } },
+        { "label": "Dominar cuentas clave", "weights": { "Gestión de clientes y KAM": 4 } },
+        { "label": "Actualizarme en IA y tecnología", "weights": { "Innovación y tecnología": 4 } }
+      ]
+    },
+    {
+      "id": "current_blocker",
+      "step": "02",
+      "eyebrow": "Bloqueo actual",
+      "question": "Lo que más me frena hoy es...",
+      "options": [
+        { "label": "Improviso demasiado en las ventas", "weights": { "Habilidades de Venta": 3, "Negociación y persuasión": 1 }, "signals": ["metodo", "prospeccion", "pipeline"] },
+        { "label": "Me falta visión de negocio", "weights": { "Estrategia y análisis": 3 }, "signals": ["crecimiento", "estrategia", "rentabilidad"] },
+        { "label": "No cierro conversaciones difíciles", "weights": { "Negociación y persuasión": 3 }, "signals": ["negociacion", "objeciones", "influir"] },
+        { "label": "Me cuesta movilizar al equipo o al cliente", "weights": { "Liderazgo y habilidades blandas": 3, "Gestión de clientes y KAM": 1 }, "signals": ["liderazgo", "equipo", "confianza"] },
+        { "label": "No estoy aprovechando la IA ni el CRM", "weights": { "Innovación y tecnología": 3 }, "signals": ["ia", "crm", "tecnologia"] }
+      ]
+    },
+    {
+      "id": "reader_profile",
+      "step": "03",
+      "eyebrow": "Perfil",
+      "question": "Tu contexto ahora mismo se parece más a...",
+      "options": [
+        { "label": "Comercial o account que quiere subir nivel", "weights": { "Habilidades de Venta": 2, "Negociación y persuasión": 1 } },
+        { "label": "Responsable comercial o directivo", "weights": { "Liderazgo y habilidades blandas": 2, "Estrategia y análisis": 2 } },
+        { "label": "KAM o gestor de clientes estratégicos", "weights": { "Gestión de clientes y KAM": 3 } },
+        { "label": "Perfil de marketing / revenue / growth", "weights": { "Marketing y canales": 2, "Innovación y tecnología": 2, "Estrategia y análisis": 1 } },
+        { "label": "Consultor o profesional que vende soluciones complejas", "weights": { "Habilidades de Venta": 2, "Estrategia y análisis": 1, "Gestión de clientes y KAM": 1 } }
+      ]
+    },
+    {
+      "id": "learning_style",
+      "step": "04",
+      "eyebrow": "Forma de aprender",
+      "question": "Cuando te llevas un libro a verano, prefieres que sea...",
+      "options": [
+        { "label": "Muy práctico, para aplicar al día siguiente", "weights": { "Habilidades de Venta": 2, "Gestión de clientes y KAM": 1 }, "signals": ["practico", "guia", "manual"] },
+        { "label": "Estratégico, para ordenar ideas y decidir mejor", "weights": { "Estrategia y análisis": 2 }, "signals": ["marcos", "estrategia", "casos"] },
+        { "label": "Potente en comunicación e influencia", "weights": { "Negociación y persuasión": 2 }, "signals": ["story", "negoci", "influir"] },
+        { "label": "Inspirador, para cambiar mentalidad", "weights": { "Liderazgo y habilidades blandas": 2 }, "signals": ["lider", "mentalidad", "confianza"] },
+        { "label": "Muy actual, con tecnología y cambio de mercado", "weights": { "Innovación y tecnología": 2, "Marketing y canales": 1 }, "signals": ["ia", "crm", "digital"] }
+      ]
+    },
+    {
+      "id": "commercial_focus",
+      "step": "05",
+      "eyebrow": "Foco comercial",
+      "question": "Si solo mejoras una palanca este verano, ¿cuál eliges?",
+      "options": [
+        { "label": "Prospección y pipeline", "weights": { "Habilidades de Venta": 3 }, "signals": ["pipeline", "prospeccion", "venta"] },
+        { "label": "Posicionamiento y crecimiento", "weights": { "Estrategia y análisis": 3, "Marketing y canales": 1 }, "signals": ["crecimiento", "mercado", "posicion"] },
+        { "label": "Grandes cuentas y fidelización", "weights": { "Gestión de clientes y KAM": 3 }, "signals": ["cuentas", "cliente", "fidel"] },
+        { "label": "Negociación y cierre", "weights": { "Negociación y persuasión": 3 }, "signals": ["cierre", "negoci", "objeciones"] },
+        { "label": "Liderazgo del cambio", "weights": { "Liderazgo y habilidades blandas": 3 }, "signals": ["equipo", "lider", "cambio"] },
+        { "label": "IA, CRM o automatización", "weights": { "Innovación y tecnología": 3 }, "signals": ["ia", "crm", "automat"] }
+      ]
+    },
+    {
+      "id": "commitment",
+      "step": "06",
+      "eyebrow": "Compromiso",
+      "question": "En septiembre te gustaría volver con...",
+      "options": [
+        { "label": "Un método comercial más sólido", "weights": { "Habilidades de Venta": 2, "Estrategia y análisis": 1 } },
+        { "label": "Más criterio para decidir y crecer", "weights": { "Estrategia y análisis": 2 } },
+        { "label": "Más capacidad para influir y cerrar", "weights": { "Negociación y persuasión": 2 } },
+        { "label": "Más autoridad como líder", "weights": { "Liderazgo y habilidades blandas": 2 } },
+        { "label": "Más profundidad con clientes clave", "weights": { "Gestión de clientes y KAM": 2 } },
+        { "label": "Una mentalidad mucho más actual", "weights": { "Innovación y tecnología": 2, "Marketing y canales": 1 } }
+      ]
+    }
+  ],
+  "program": {
+    "title": "Sales Business School Online",
+    "subtitle": "Un intensivo de verano 100% online para avanzar con metodo comercial de verdad.",
+    "body": "Si estas lecturas te mueven, este verano tambien puede servirte para reforzar tu forma de vender con un programa online, practico y pensado para profesionales que quieren volver con mas criterio, mas estructura y mas confianza comercial.",
+    "bullets": [
+      "100% online para avanzar desde donde estes y sin depender de horarios fijos.",
+      "3 meses de acceso para organizarte a tu ritmo durante el verano.",
+      "Metodo de Venta Consultiva para vender con mas estructura y menos improvisacion.",
+      "Casos, materiales y enfoque practico para aplicar lo aprendido en conversaciones reales."
+    ],
+    "primaryLabel": "Quiero saber mas",
+    "primaryUrl": "https://salesbusinessschool.es/programa-certificado-consultor-de-ventas-online-2/"
+  }
+}
